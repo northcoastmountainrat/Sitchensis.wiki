@@ -51,7 +51,7 @@ Lastly, in the trunk data you may reference one portion of a trunk to another at
 ## ["segments" tab](#table-of-contents)
 Segments are essentially defined the same way as trunks, except that the data they include location data (height, distance, azimuth, reference, and ref type) for the base (proximal) and top (distal) portion of the segment. Segments are named by hyphenating there origin name and top node name (see table and manuscript). 
 
-Another difference is related to supplemental measurements and buttresses, which will be addressed below the table. Pay special attention to the 'name' and 'position' columns when dealing with these. 
+Another difference between trunks and segments is related to supplemental measurements and buttresses, which will be addressed below the table. Pay special attention to the 'name' and 'position' columns when dealing with these. 
 
 The table below addresses some of the unique features of segment data:  
 
@@ -64,11 +64,43 @@ The table below addresses some of the unique features of segment data:
 |base-|-|prefix refers to measurements to locate and size the **proximal** end of the segment. If the segment arises from its reference (e.g. M or a node) then "base azi" and "base dist" are 0|
 |top-|-|prefix refers to measurements to locate the size and **distal** end of the segment.|
 |midsegment dist|(m)|For mid-segment segments this is the **distance** to one of the ends of to segment of origin. For mid-segment segments from trunks (main or type "T" segments) you need not enter this, rather record only the height.|
-|midsegment ref|-|For mid-segment segments this is the **name** to one of the ends of to segment of origin. For example for mid-segment segment 1-2-3 this can either be 1 or 2, for mid-segment segment M-1-4 this can either be M or 1. For mid-segment segments from trunks (main or type "T" segments) you need not enter this, rather record only the height.|
+|midsegment ref|-|For mid-segment segments this is the **name** to one of the ends of to segment of origin. For example for mid-segment segment "1-2-3" this can either be "1" or "2", for mid-segment segment "M-1-4" this can either be "M" or "1". For mid-segment segments from trunks (main or type "T" segments) you need not enter this, rather, record only the height.|
+
+### Segment references
+Segment bases and tops are typically referenced to the main trunk ("M") and _SITCHENSIS_ calculates the position and radius of the main trunk at the height of the base or top. Segments can also be referenced to node names, custom reference names, or to particular heights along the main trunk.  
+
+Table demonstrating options for referencing bases or tops of segments:  
+
+|reference|example|notes|
+|:---:|:---:|:---|
+|main trunk|"M"|references main trunk at same height as segment base or top|
+|top of main trunk|"Mtop"|references main trunk at highest location, useful for referencing type "T" segments to a snapped off main trunk below.|
+|main trunk at a particular height|"M@54.6"|references main trunk at a specific height|
+|another type "T" segment|segment name such as: "1-2"|For mid-segment segments its best to reference the base to the segment of origin, in this case base distance and azimuth are 0 and base ref type is "f2p"|
+|a type "B" or "L" segment|segment name such as: "M-10" or "10-11"|For mid-segment segments its best to reference the base to the segment of origin, in this case base distance and azimuth are 0 and base ref type is "p2p"|
+|a node|"5"|the reference node name|
+|custom|"tape"|exact name of custom reference from cust ref tab|
+
+**_Important note about mid-segment segments:_**  
+* For mid-segment segments from trunks (main of type "T" segments): record the height of the base and use correct naming
+* For mid-segment segments from type "B" or "L": record the midsegment dist and ref, record base height as 'calc' and leave azi blank
+
+### Supplemental measurements and buttressing
+Segment nodes are designed to represent changes in direction or diameter resulting from a event in the tree's life. Sometimes segment ends are far apart and there is a lot of curve or taper between ends. To accurately capture the trees structure we take supplemental measurements along the segment. Like segments, these receive height, diameter, dist, azimuth, ref, and ref type. Buttresses are sometimes present below large appendages and are modeled as an inverted cone from the branch base to a specified height below the branch. Both are enter as an addition row for the segment as demonstrated below: 
+
+1. Data showing segment, supplemental, and buttress data.  
+
+2. Splitting segment at location of supplemental  
+
+3. Adding info to necessary locations.  
+
+4. Changing "postition" column without renaming segment.  
+
+5. Adding a buttress row.  
 
 
 
-Mtop, supplemental and buttresses, M@notation, height info for mid-segment segments, custom refs, no calc in azi columns.
+supplemental and buttresses, height info for mid-segment segments, no calc in azi columns.
 
 ## ["branches" tab](#table-of-contents)
 ## ["custom refs" tab](#table-of-contents)

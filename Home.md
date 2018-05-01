@@ -29,8 +29,11 @@ All measurements are made with precision of 0.1 in the units specified.
 |%dead|(%)|Visually estimated amount of dead. For trunks and segments this is % dead cambium. This only applies to branches outside the normal range of variability. Do not apply this to branches with naturally dead small branchlets, generally only is branch is especially sparse (>20% dead)|
 |fuzz|(count)|Number of branchlets on trunk sections or segments. Branchelets are branches smaller in diameter than a predetermined cutoff for a given species, usually categorized in small (s_fuzz) and large (l_fuzz) classes.|
 
+## "main trunk et al." tab
+Main trunks are mapped using diameter wraps at different heights along the trunk. Each diameter wrap is associated with a height, diameter, distance, azimuth, reference, ref type, %dead, fuzz count, and notes. %dead and fuzz counts for the trunk section between the current diameter wrap and the one above it and entered on the current diameter-wrap row.  
 
+For leaning trunks, data for distances and azimuths from a reference can be sparse, meaning that they need not all be filled in. _SITCHENSIS_ will interpolate distances and azimuths of rows missing these data. The top and bottom rows **MUST** have a distance and azimuth, if the don't the Process_Log file with record an error and the tree calculations will not complete.
 
-
+Lastly, in the trunk data you may reference one portion of a trunk to another at a different height. To do this use "@" notation. For example, if I measure a trunk diameter at 70 m and want to reference its distance and azimuth relative to the trunk at 65 m I will enter "M@65" in the reference column for that row. 
 
 

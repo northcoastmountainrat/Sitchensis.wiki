@@ -15,7 +15,7 @@ Enter field data into this template and save it as : "tree_name.xlsx". _SITCHENS
   * [Segments](#segments-tab)
   * [Branches](#branches-tab)
   * [Custom references](#custom-refs-tab)
-  * [Correcting declination](declination-tab)
+  * [Correcting declination](#declination-tab)
 
 ## [Recommended workflow](#table-of-contents)
 The Sitchensis workflow is iterative based on errors it catches, correction of errors by the user, and rerunning of the program. 

@@ -13,6 +13,17 @@ The Sitchensis workflow is iterative based on errors it catches, correction of e
 4. Once all errors are corrected _SITCHENSIS_ outputs an excel file with the final Cartesian coordinates along with all other columns necessary to calculate the final numbers for trunks, segments, and branches into the output folder. This file has the same name as the input file but with the current date appended. As an additional final step, _SITCHENSIS_ offers a function to consolidate all output tree files into a single file for calculating whole-tree numbers.
 5. Enter the consolidated file into the calculation template and calculate whole-tree numbers. 
 
-# 
+# TreeTemplate file
+All measurements are made with precision of 0.1 in the units specified. 
+
+|Column|Units|Description|
+|:---:|:---:|:---|
+|name|-|Name of tree component. Capital letter for trunks (e.g. M), unique hyphenated name for segments <br>(e.g. M-10, 10-11), unique numeric name for branches|
+|height|(m)|height above average ground level, taken from vertically hung fiberglass tape measure|
+|diam|(cm)|diameter of trunk at a particular height, diameter of the base (proximal) or top (distal) end of a segment, or branch base past the branch collar. Always measure at natural constrictions to obtain a minimum diameter.|
+|dist <br>(extension)|(m)|horizontal distance from reference to target. For trunks this is the distance from the center of the tree at average ground level or for a custom reference, for segments it is the distance from any reference (including a custom reference) to its base or top node. For branches it is the distance from branch base to branch top|
+||||
+
+
 
 

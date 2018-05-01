@@ -1,11 +1,23 @@
 # Instructions for using _SITCHENSIS_
 This is a companion to the paper: "" (insert link here)  
-This set of instructions will begin with a table of definitions for column headings common to all tabs. It then goes through the Excel template tab-by-tab with a new table in each section for column headings specific to that tab. Short explanations are also provided when necessary. 
+
+This set of instructions will begin with a table of definitions for column headings common to all tabs. It then goes through the Excel template tab-by-tab with a new table in each section for column headings specific to that tab. Short explanations are also provided when necessary.  
+
+It may help to consult the included tree file called "MothershipClean.xlsx" in the SitchensisTest folder on this GitHub repository while reading these instructions. 
 
 # Overview
 Enter field data into this template and save it as : "tree_name.xlsx". _SITCHENSIS_ can then read this file directly, calculate Cartesian coordinates for all locations in the tree. _SITCHENSIS_ creates a sub-directory called "sitchensis_outputs" where it outputs an error-screening file, a process log file, and the final calculated coordinates. 
 
-## Recommended workflow
+# Table of contents  
+  * [Recommended workflow](#recommended-workflow)
+  * [TreeTemplate file](#treetemplate-file)
+  * [Main trunk](#main-trunk-et-al-tab)
+  * [Segments](#segments-tab)
+  * [Branches](#branches-tab)
+  * [Custom references](#custom-refs-tab)
+  * [Correcting declination](declination-tab)
+
+## [Recommended workflow](#table-of-contents)
 The Sitchensis workflow is iterative based on errors it catches, correction of errors by the user, and rerunning of the program. 
 1. Enter data into a standardized template for each tree then feed to the program. From a command prompt type:  
 `python RunTree.py`
@@ -14,7 +26,7 @@ The Sitchensis workflow is iterative based on errors it catches, correction of e
 4. Once all errors are corrected _SITCHENSIS_ outputs an excel file with the final Cartesian coordinates along with all other columns necessary to calculate the final numbers for trunks, segments, and branches into the output folder. This file has the same name as the input file but with the current date appended. As an additional final step, _SITCHENSIS_ offers a function to consolidate all output tree files into a single file for calculating whole-tree numbers.
 5. Enter the consolidated file into the calculation template and calculate whole-tree numbers. 
 
-# TreeTemplate file
+# [TreeTemplate file](#table-of-contents)
 All measurements are made with precision of 0.1 in the units specified. 
 
 |Column|Units|Description|
@@ -29,11 +41,35 @@ All measurements are made with precision of 0.1 in the units specified.
 |%dead|(%)|Visually estimated amount of dead. For trunks and segments this is % dead cambium. This only applies to branches outside the normal range of variability. Do not apply this to branches with naturally dead small branchlets, generally only is branch is especially sparse (>20% dead)|
 |fuzz|(count)|Number of branchlets on trunk sections or segments. Branchelets are branches smaller in diameter than a predetermined cutoff for a given species, usually categorized in small (s_fuzz) and large (l_fuzz) classes.|
 
-## "main trunk et al." tab
+## ["main trunk et al." tab](#table-of-contents)
 Main trunks are mapped using diameter wraps at different heights along the trunk. Each diameter wrap is associated with a height, diameter, distance, azimuth, reference, ref type, %dead, fuzz count, and notes. %dead and fuzz counts for the trunk section between the current diameter wrap and the one above it and entered on the current diameter-wrap row.  
 
 For leaning trunks, data for distances and azimuths from a reference can be sparse, meaning that they need not all be filled in. _SITCHENSIS_ will interpolate distances and azimuths of rows missing these data. The top and bottom rows **MUST** have a distance and azimuth, if the don't the Process_Log file with record an error and the tree calculations will not complete.
 
 Lastly, in the trunk data you may reference one portion of a trunk to another at a different height. To do this use "@" notation. For example, if I measure a trunk diameter at 70 m and want to reference its distance and azimuth relative to the trunk at 65 m I will enter "M@65" in the reference column for that row. 
 
+## ["segments" tab](#table-of-contents)
+Segments are essentially defined the same way as trunks, except that the data they include location data (height, distance, azimuth, reference, and ref type) for the base (proximal) and top (distal) portion of the segment. Segments are named by hyphenating there origin name and top node name (see table and manuscript). 
 
+Another difference is related to supplemental measurements and buttresses, which will be addressed below the table. Pay special attention to the 'name' and 'position' columns when dealing with these. 
+
+The table below addresses some of the unique features of segment data:  
+
+|Column|Units|Description|
+|:---:|:---:|:---| 
+|position|-|For all segments this in 'base', if you enter one or more rows for a supplemental measurement or a buttress position will be either "mid" for supplemental rows or "butt" for buttress rows.|
+|name|-|Hyphenated name based on base and top nodes. If from main trunks then name is: "trunk_name-node_name", if from a node then name is: "base node_name-top node_name", if from middle of a segment (i.e. a mid-segment segment) then name is: "origin segment_name-top node_name" (e.g. "M-1", "1-2","1-2-3")|
+|O/E|-|Original or Epicormic. Distinguished the type of branch. Original branches are as old as the tree at that height and were produced by the apical meristem, epicormic branches are younger then the tree at that height and arise from the vascular cambium.|
+|type|-|"B" for branch, "L" for limb, "T" for trunk. Type "B" are <45&deg; above horizontal, Type "T" are >45&deg; above horizontal, and Type "L" are type "B" giving rise to one or more type T segments.|
+|base-|-|prefix refers to measurements to locate and size the **proximal** end of the segment. If the segment arises from its reference (e.g. M or a node) then "base azi" and "base dist" are 0|
+|top-|-|prefix refers to measurements to locate the size and **distal** end of the segment.|
+|midsegment dist|(m)|For mid-segment segments this is the **distance** to one of the ends of to segment of origin. For mid-segment segments from trunks (main or type "T" segments) you need not enter this, rather record only the height.|
+|midsegment ref|-|For mid-segment segments this is the **name** to one of the ends of to segment of origin. For example for mid-segment segment 1-2-3 this can either be 1 or 2, for mid-segment segment M-1-4 this can either be M or 1. For mid-segment segments from trunks (main or type "T" segments) you need not enter this, rather record only the height.|
+
+
+
+Mtop, supplemental and buttresses, M@notation, height info for mid-segment segments, custom refs, no calc in azi columns.
+
+## ["branches" tab](#table-of-contents)
+## ["custom refs" tab](#table-of-contents)
+## ["declination" tab](#table-of-contents)

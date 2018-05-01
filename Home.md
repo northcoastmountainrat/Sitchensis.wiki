@@ -1,4 +1,5 @@
 # Instructions for using _SITCHENSIS_
+This is a companion to the paper: "" (insert link here)  
 This set of instructions will begin with a table of definitions for column headings common to all tabs. It then goes through the Excel template tab-by-tab with a new table in each section for column headings specific to that tab. Short explanations are also provided when necessary. 
 
 # Overview
@@ -18,11 +19,17 @@ All measurements are made with precision of 0.1 in the units specified.
 
 |Column|Units|Description|
 |:---:|:---:|:---|
-|name|-|Name of tree component. Capital letter for trunks (e.g. M), unique hyphenated name for segments <br>(e.g. M-10, 10-11), unique numeric name for branches|
+|name|-|Name of tree component. Capital letter for trunks (e.g. M), unique hyphenated name for segments <br>(e.g. M-10, 10-11), unique numeric name for branches.|
 |height|(m)|height above average ground level, taken from vertically hung fiberglass tape measure|
 |diam|(cm)|diameter of trunk at a particular height, diameter of the base (proximal) or top (distal) end of a segment, or branch base past the branch collar. Always measure at natural constrictions to obtain a minimum diameter.|
 |dist <br>(extension)|(m)|horizontal distance from reference to target. For trunks this is the distance from the center of the tree at average ground level or for a custom reference, for segments it is the distance from any reference (including a custom reference) to its base or top node. For branches it is the distance from branch base to branch top|
-||||
+|azi|(&deg;)|Azimuth from reference to target relative to North. If using magnetic North, enter declination in the "declination" tab.|
+|ref|-|name of the reference for calculating Cartesian coordinates from, can be name of trunk (e.g. M), a node (e.g. 5), or a custom reference (e.g. custRef). If a custom reference it must be defined in the "cust refs" tab and be spelled exactly as it is in the name column of "cust refs".|
+|ref type|-|Specifies how distance was measured from reference to target. Options are "f2p","p2p","p2f",or "f2f". Use "f" if measured from or to the face of a tree component and "p" if measured from or to pith (center) of tree component|
+|%dead|(%)|Visually estimated amount of dead. For trunks and segments this is % dead cambium. This only applies to branches outside the normal range of variability. Do not apply this to branches with naturally dead small branchlets, generally only is branch is especially sparse (>20% dead)|
+|fuzz|(count)|Number of branchlets on trunk sections or segments. Branchelets are branches smaller in diameter than a predetermined cutoff for a given species, usually categorized in small (s_fuzz) and large (l_fuzz) classes.|
+
+
 
 
 

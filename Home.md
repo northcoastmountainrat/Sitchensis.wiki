@@ -1,12 +1,25 @@
-# Instructions for using _SITCHENSIS_
-This is a companion to the paper: "" (insert link here)  
+# Instructions for using tree data template and _SITCHENSIS_
+This program is a companion to the paper: "" (insert link here)  
 
-This set of instructions will begin with a table of definitions for column headings common to all tabs. It then goes through the Excel template tab-by-tab with a new table in each section for column headings specific to that tab. Short explanations are also provided when necessary.  
+The following instructions describe how to use the Excel template for entering and error checking 3D tree crown mapping data in _SITCHENSIS_. The template is located in the "Templates" folder in this repository.
+
+The instructions begin with a table of definitions for column headings common to all tabs in the template. It then goes through template tab-by-tab with new tables for tabs with specific column headings. Explanations of nuances in the process are also provided in each section.  
 
 It may help to consult the included tree file called "MothershipClean.xlsx" in the SitchensisTest folder on this GitHub repository while reading these instructions. 
 
 # Overview
-Enter field data into this template and save it as : "tree_name.xlsx". _SITCHENSIS_ can then read this file directly, calculate Cartesian coordinates for all locations in the tree. _SITCHENSIS_ creates a sub-directory called "sitchensis_outputs" where it outputs an error-screening file, a process log file, and the final calculated coordinates. 
+Begin by entering field data into the template and save it as : "tree_name.xlsx". _SITCHENSIS_ can then read this file directly and calculate Cartesian coordinates for all locations in the tree. _SITCHENSIS_ creates a sub-directory within the source folder of the input tree file called "sitchensis_outputs" where it outputs error-screening and process-log text files, as well as the final calculated coordinates. 
+
+# How to run _SITCHENSIS_  
+1. Follow the installation instructions in the README file in the Sitchensis repository
+2. To run _SITCHENSIS_, open a command prompt and navigate to the directory where the tree input files reside
+ex: `cd C:\tree_files`
+3. On a PC type:
+`python run_tree.py`
+On Mac or Linux:
+`pythonw run_tree.py`
+4. Navigate to the tree file and click "open"
+
 
 # Table of contents  
   * [Recommended workflow](#recommended-workflow)
@@ -19,12 +32,11 @@ Enter field data into this template and save it as : "tree_name.xlsx". _SITCHENS
 
 ## [Recommended workflow](#table-of-contents)
 The Sitchensis workflow is iterative based on errors it catches, correction of errors by the user, and rerunning of the program. 
-1. Enter data into a standardized template for each tree then feed to the program. From a command prompt type:  
-`python RunTree.py`
-2. If errors in the data file do not allow Sitchensis to complete, consult the log files. Fix errors in the excel file. Once major organizational data errors are rectified, Sitchensis outputs a 3D tree rendering in a browser window. 
-3. When the 3D tree renders, pan, zoom, and rotate the tree in any direction as well as turn on or off the display of segments, branches, and their names to look for errors such as floating or inflated appendages. Correct any errors in the input file.
-4. Once all errors are corrected _SITCHENSIS_ outputs an excel file with the final Cartesian coordinates along with all other columns necessary to calculate the final numbers for trunks, segments, and branches into the output folder. This file has the same name as the input file but with the current date appended. As an additional final step, _SITCHENSIS_ offers a function to consolidate all output tree files into a single file for calculating whole-tree numbers.
-5. Enter the consolidated file into the calculation template and calculate whole-tree numbers. 
+1. Enter data into a standardized Excel template for each tree then feed to the program.  
+2. If errors in the data file do not allow Sitchensis to complete, consult the log files and fix corresponding errors in the Excel file. Once major organizational data errors are rectified, Sitchensis outputs a 3D tree rendering in a browser window. 
+3. When the 3D tree renders, pan, zoom, and rotate in any direction as well as turn on or off the display of segments, branches, and their names to look for errors such as floating or inflated appendages. Correct corresponding errors in the Excel file.
+4. Once all errors are corrected _SITCHENSIS_ outputs another Excel file with the final Cartesian coordinates along with all other columns necessary to calculate the final numbers for trunks, segments, and branches into the output folder. This file has the same name as the input file but with the current date appended. As an additional final step, _SITCHENSIS_ offers a function to consolidate all output tree files into a single file for calculating whole-tree numbers.
+5. Enter the consolidated file into the calculation template located in the "Templates" folder of this repository and calculate whole-tree numbers. 
 
 # [TreeTemplate file](#table-of-contents)
 All measurements are made with precision of 0.1 in the units specified. 

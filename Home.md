@@ -125,15 +125,16 @@ Branch bases are located by specifying their origin on the tree. The origin in s
 |origin|-|name of trunk, segment, or node branch arises from. For example, branches from the main trunk, from the middle of segment "1-2", and from the node "2" have origins of "M", "1-2", and "2" respectively|
 |O/E|-|Original or Epicormic. Distinguished the type of branch. Original branches are as old as the tree at that height and were produced by the apical meristem, epicormic branches are younger then the tree at that height and arise from the vascular cambium.|
 |L/D|-|Live or dead, use "L" or "D"|
-|orig azi|(&deg;)||
-|cent azi|(&deg;)||
-|HD|||
-|path length|-||
-|slope|(&deg;)||
-|VD|||
-|top diam|||
-
-
+|orig azi|(&deg;)|for branches from a trunk this is azimuth from trunk center to branch base on circumference of trunk, otherwise it is the same as cent azi|
+|cent azi|(&deg;)|azimuth from branch base to centroid of foliage mass|
+|HD|(m)|horizontal distance from branch base to branch tip|
+|path length|(m)|length of branch axis greater than a species-specific cutoff diameter|
+|slope|(&deg;)|slope from branch base to centroid of foliage mass|
+|VD|(m)|for steeply-sloped branches (>45&deg;) measuring a vertical offset of branch foliage mass to branch base is more accurate than slope|
+|top diam|(cm)|broken and dead branches have a top diameter|
+|midsegment dist|(m)|For branches from a Type "L" or "B" segment, this is the **distance** to one of the segment ends.|
+|midsegment ref|-|For branches from a Type "L" or "B" segment, this is the **distance** to one of the segment ends. For a mid-segment branch from segment "1-2" this can either be "1" or "2", for a mid-segment branch from mid-segment segment "1-2-3" this can either be "1-2" or "3".|  
 
 ## ["custom refs" tab](#table-of-contents)
 ## ["declination" tab](#table-of-contents)
+## ["footprint" tab](#table-of-contents)

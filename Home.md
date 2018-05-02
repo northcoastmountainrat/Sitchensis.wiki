@@ -89,17 +89,14 @@ Table demonstrating options for referencing bases or tops of segments:
 Segment nodes are designed to represent changes in direction or diameter resulting from a event in the tree's life. Sometimes segment ends are far apart and there is a lot of curve or taper between ends. To accurately capture the trees structure we take supplemental measurements along the segment. Like segments, these receive height, diameter, dist, azimuth, ref, and ref type. Buttresses are sometimes present below large appendages and are modeled as an inverted cone from the branch base to a specified height below the branch. Both are enter as an addition row for the segment as demonstrated below: 
 
 1. Data showing segment, supplemental, and buttress data.  
+[[https://github.com/northcoastmountainrat/Sitchensis/blob/master/images/original_data.png|alt=Original Data]]
+[[https://github.com/northcoastmountainrat/Sitchensis/blob/master/images/supp_data.png|alt=Supplemental Data]]
 
-![Original data]( https://https://github.com/northcoastmountainrat/Sitchensis/tree/master/images/original_data.png)  
-![Supplementary data](https://github.com/northcoastmountainrat/Sitchensis/tree/master/images/supp_data.png) 
+2. Splitting segment at location of supplemental and adding buttress based on note. Note the position and name change for the buttress.  
+[[https://github.com/northcoastmountainrat/Sitchensis/blob/master/images/split_row.png|alt=Original Data]]
 
-2. Splitting segment at location of supplemental  
-
-3. Adding info to necessary locations.  
-
-4. Changing "postition" column without renaming segment.  
-
-5. Adding a buttress row.  
+3. Adding info to necessary locations. Note the position info for the supplemental rows, the segment names stays the same. 
+[[https://github.com/northcoastmountainrat/Sitchensis/blob/master/images/Fill_in.png|alt=Original Data]]
 
 ## ["branches" tab](#table-of-contents)
 

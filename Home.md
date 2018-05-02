@@ -1,4 +1,4 @@
-# Instructions for using tree data template and _SITCHENSIS_
+# Using the tree data template and _SITCHENSIS_
 This program is a companion to the paper: "" (insert link here)  
 
 The following instructions describe how to use the Excel template for entering and error checking 3D tree crown mapping data in _SITCHENSIS_. The template is located in the "Templates" folder in this repository.
@@ -104,7 +104,7 @@ Segment nodes are designed to represent changes in direction or diameter resulti
 [[https://github.com/northcoastmountainrat/Sitchensis/blob/master/images/original_data.png|alt=Original Data]]
 [[https://github.com/northcoastmountainrat/Sitchensis/blob/master/images/supp_data.png|alt=Supplemental Data]]
 
-2. Splitting segment at location of supplemental and adding buttress based on note. Note the position and name change for the buttress.  
+2. Splitting segment at location of supplemental and adding buttress based on note. Note the "position" and "name" change for the buttress.  
 [[https://github.com/northcoastmountainrat/Sitchensis/blob/master/images/split_row.png|alt=Original Data]]
 
 3. Adding info to necessary locations. Note the position info for the supplemental rows, the segment names stays the same. 

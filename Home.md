@@ -39,7 +39,7 @@ The Sitchensis workflow is iterative based on errors it catches, correction of e
 5. Enter the consolidated file into the calculation template located in the "Templates" folder of this repository and calculate whole-tree numbers. 
 
 # [TreeTemplate file](#table-of-contents)
-All measurements are made with precision of 0.1 in the units specified. 
+All measurements are made with precision of 0.1 in the units specified except for azimuth, slope, %dead, and any counts.
 
 Table 1: Definitions of columns common to all tabs in the Excel data entry template
 
@@ -152,8 +152,18 @@ This tab is potentially confusing because the reference also needs a reference. 
 |ref y|(m)|The y-coordinate of the reference for the custom reference, if referencing to the tree center at ground level this is 0|
 
 ## ["declination" tab](#table-of-contents)
-We recommend to _never_ set compass declination to avoid confusion when you forget to reset declination between sites or to have different teams with a different declination on their compasses. It is trivial to find the declination of the site at the time it was visited on the [internet](https://www.ngdc.noaa.gov/geomag-web/#declination).
+We recommend to _never_ set compass declination to avoid confusion when you forget to reset declination between sites or to have different teams with a different declination on their compasses. It is trivial to find the declination of the site at the time it was visited on the [internet](https://www.ngdc.noaa.gov/geomag-web/#declination). You can then enter the declination on this tab and _SITCHENSIS_ will automatically add this to the azimuths taken in the field.  
 
-If you did not correct your declination on your compass before going into the field (we recommend to never set compass declination to ac
+If you did set compass declination in the field then either leave this tab blank or enter zero for "declination".
+
+|Column|Units|Description|
+|:---:|:---:|:---|
+|easting|(m)|UTM easting value, not used be _SITCHENSIS_ only for your records|
+|northing|(m)|UTM northing value, not used be _SITCHENSIS_ only for your records|
+|long|(decimal degrees)|longitude, not used be _SITCHENSIS_ only for your records|
+|lat|(decimal degrees)|latitude, not used be _SITCHENSIS_ only for your records|
+|date|-|date used to calculate declination at long and lat, not used be _SITCHENSIS_ only for your records|
+|declination|(&deg;)|value to add to all azimuth meausrements, because _SITCHENSIS_ simply adds this, it is on the user to correctly specify the sign|
 
 ## ["footprint" tab](#table-of-contents)
+This information is not used by _SITCHENSIS_ but is provided for completeness. The lower diameters on the main trunk for heavily buttressed trees should be augmented to to reflect their true cross-sectional area. This process is described in the paper linked at the top of the page. In short, you calculate a functional diameter based on the diameter of a circle with the same cross-sectional area of the trunk at a given height. These columns are a place to document this correction. This tab will have the original diameter wraps, while the main trunk tab will contain only the corrected diameters. 

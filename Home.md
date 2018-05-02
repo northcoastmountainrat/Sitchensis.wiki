@@ -115,27 +115,25 @@ Segment nodes are designed to represent changes in direction or diameter resulti
 ## ["branches" tab](#table-of-contents)
 Branch bases are located by specifying their origin on the tree. The origin in simply the name of the trunk, segment, or node they arise from. To top is located by specifying the horizontal distance (HD), azimuth, and slope.  
 
-Midsegment branch bases are similar to mid-segment segments:  
-
-**_Mid-segment branchess:_**  
-* For mid-segment branches from trunks (main trunk or type "T" segments): record the height of the base and use name of trunk as origin
-* For mid-segment branches from type "B" or "L" segments: record the mid-segment dist and ref, record base height as 'calc' and make origin azi the same as centroid azi.  
+**_Midsegment branches_** are similar to mid-segment segments:  
+* those from trunks (main trunk or type "T" segments): record the height of the base and use name of trunk as origin
+* those from type "B" or "L" segments: record the mid-segment dist and ref, record base height as 'calc' and make origin azi the same as centroid azi.  
 
 |Column|Units|Description|
 |:---:|:---:|:---|
+|name|-|unique number for each branch|
+|origin|-|name of trunk, segment, or node branch arises from. For example, branches from the main trunk, from the middle of segment "1-2", and from the node "2" have origins of "M", "1-2", and "2" respectively|
+|O/E|-|Original or Epicormic. Distinguished the type of branch. Original branches are as old as the tree at that height and were produced by the apical meristem, epicormic branches are younger then the tree at that height and arise from the vascular cambium.|
+|L/D|-|Live or dead, use "L" or "D"|
 ||||
 ||||
 ||||
 ||||
 ||||
 ||||
-||||
-||||
-||||
-||||
-||||
-||||
-
+|%dead|||
+|top diam|||
+|path length|-||
 
 
 ## ["custom refs" tab](#table-of-contents)

@@ -90,8 +90,8 @@ Segment nodes are designed to represent changes in direction or diameter resulti
 
 1. Data showing segment, supplemental, and buttress data.  
 
-![Original data]( https://raw.githubusercontent.com/northcoastmountainrat/Sitchensis/tree/master/images/original_data.png)  
-![Supplementary data]
+![Original data]( https://https://github.com/northcoastmountainrat/Sitchensis/tree/master/images/original_data.png)  
+![Supplementary data](https://github.com/northcoastmountainrat/Sitchensis/tree/master/images/supp_data.png) 
 
 2. Splitting segment at location of supplemental  
 
@@ -101,10 +101,8 @@ Segment nodes are designed to represent changes in direction or diameter resulti
 
 5. Adding a buttress row.  
 
-
-
-supplemental and buttresses, height info for mid-segment segments, no calc in azi columns.
-
 ## ["branches" tab](#table-of-contents)
+
+
 ## ["custom refs" tab](#table-of-contents)
 ## ["declination" tab](#table-of-contents)

@@ -152,4 +152,8 @@ This tab is potentially confusing because the reference also needs a reference. 
 |ref y|(m)|The y-coordinate of the reference for the custom reference, if referencing to the tree center at ground level this is 0|
 
 ## ["declination" tab](#table-of-contents)
+We recommend to _never_ set compass declination to avoid confusion when you forget to reset declination between sites or to have different teams with a different declination on their compasses. It is trivial to find the declination of the site at the time it was visited on the [internet](https://www.ngdc.noaa.gov/geomag-web/#declination).
+
+If you did not correct your declination on your compass before going into the field (we recommend to never set compass declination to ac
+
 ## ["footprint" tab](#table-of-contents)

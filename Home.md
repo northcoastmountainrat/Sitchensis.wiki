@@ -97,22 +97,45 @@ Table 3: Options for referencing bases or tops of segments
 
 **_Important note about mid-segment segments:_**  
 * For mid-segment segments from trunks (main trunk or type "T" segments): record the height of the base and use correct naming (Table 2)
-* For mid-segment segments from type "B" or "L": record the midsegment dist and ref, record base height as 'calc' and leave azi blank
+* For mid-segment segments from type "B" or "L" segments: record the mid-segment dist and ref, record base height as 'calc' and leave azi blank
 
 ### Supplemental measurements and buttressing
-Segment nodes are designed to represent changes in direction or diameter resulting from a event in the tree's life. Sometimes segment ends are far apart and there is a lot of curve or taper between ends. To accurately capture the trees structure we take supplemental measurements along the segment. Like segments, these receive height, diameter, dist, azimuth, ref, and ref type. Buttresses are sometimes present below large appendages and are modeled as an inverted cone from the branch base to a specified height below the branch. Both are enter as an addition row for the segment as demonstrated below: 
+Segment nodes are designed to represent changes in direction or diameter resulting from a event in the tree's life such as a broken and healed appendage. Sometimes segment ends are far apart and there is a lot of curve or taper between ends. To accurately capture the segment structure we take supplemental measurements along it. Like segments, these receive height, diameter, dist, azimuth, ref, and ref type. Buttresses are sometimes present below large appendages and are modeled as an inverted cone from the segment base down to a specified height on the trunk it arises from. Both are entered as an additional row as demonstrated below: 
 
-1. Data showing segment, supplemental, and buttress data.  
+1. Data showing original segment, 2 supplemental measurements, and buttress note.  
 [[https://github.com/northcoastmountainrat/Sitchensis/blob/master/images/original_data.png|alt=Original Data]]
 [[https://github.com/northcoastmountainrat/Sitchensis/blob/master/images/supp_data.png|alt=Supplemental Data]]
 
-2. Splitting segment at location of supplemental and adding buttress based on note. Note the "position" and "name" change for the buttress.  
+2. Splitting segment at location of supplemental measurements and adding buttress row based on note. Note the "position" and "name" change for the buttress.  
 [[https://github.com/northcoastmountainrat/Sitchensis/blob/master/images/split_row.png|alt=Original Data]]
 
 3. Adding info to necessary locations. Note the "position" changes to "mid" for supplemental rows while the segment name stays the same. 
 [[https://github.com/northcoastmountainrat/Sitchensis/blob/master/images/Fill_in.png|alt=Original Data]]
 
 ## ["branches" tab](#table-of-contents)
+Branch bases are located by specifying their origin on the tree. The origin in simply the name of the trunk, segment, or node they arise from. To top is located by specifying the horizontal distance (HD), azimuth, and slope.  
+
+Midsegment branch bases are similar to mid-segment segments:  
+
+**_Mid-segment branchess:_**  
+* For mid-segment branches from trunks (main trunk or type "T" segments): record the height of the base and use name of trunk as origin
+* For mid-segment branches from type "B" or "L" segments: record the mid-segment dist and ref, record base height as 'calc' and make origin azi the same as centroid azi.  
+
+|Column|Units|Description|
+|:---:|:---:|:---|
+||||
+||||
+||||
+||||
+||||
+||||
+||||
+||||
+||||
+||||
+||||
+||||
+
 
 
 ## ["custom refs" tab](#table-of-contents)

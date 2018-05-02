@@ -125,15 +125,14 @@ Branch bases are located by specifying their origin on the tree. The origin in s
 |origin|-|name of trunk, segment, or node branch arises from. For example, branches from the main trunk, from the middle of segment "1-2", and from the node "2" have origins of "M", "1-2", and "2" respectively|
 |O/E|-|Original or Epicormic. Distinguished the type of branch. Original branches are as old as the tree at that height and were produced by the apical meristem, epicormic branches are younger then the tree at that height and arise from the vascular cambium.|
 |L/D|-|Live or dead, use "L" or "D"|
-||||
-||||
-||||
-||||
-||||
-||||
-|%dead|||
-|top diam|||
+|orig azi|(&deg;)||
+|cent azi|(&deg;)||
+|HD|||
 |path length|-||
+|slope|(&deg;)||
+|VD|||
+|top diam|||
+
 
 
 ## ["custom refs" tab](#table-of-contents)

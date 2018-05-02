@@ -19,7 +19,9 @@ ex: `cd C:\tree_files`
 On Mac or Linux:
 `pythonw run_tree.py`
 4. Navigate to the tree file and click "open"
-
+5. Once all tree files have been error checked, move the calculated output files to their own folder, navigate to the folder using the command prompt and enter:
+`python consolidateTreeFiles.py`
+6. Final file is ready for input into the "CalculationTemplate.xlsx" file in the "Templates" folder of this repository
 
 # Table of contents  
   * [Recommended workflow](#recommended-workflow)

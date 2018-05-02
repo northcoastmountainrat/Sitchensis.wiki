@@ -56,14 +56,14 @@ Table 1: Definitions of columns common to all tabs in the Excel data entry templ
 |fuzz|(count)|Number of branchlets on trunk sections or segments. Branchelets are branches smaller in diameter than a predetermined cutoff for a given species, usually categorized in small (s_fuzz) and large (l_fuzz) classes.|
 
 ## ["main trunk et al." tab](#table-of-contents)
-Main trunks are mapped using diameter wraps at different heights along the trunk. Each diameter wrap is associated with a height, diameter, distance, azimuth, reference, ref type, %dead, fuzz count, and notes. %dead and fuzz counts are for the trunk section between the current diameter wrap and the one above it and entered on the current diameter-wrap row.  
+Main trunks are mapped using diameter wraps at different heights along the trunk. Each wrap is associated with a height, diameter, distance, azimuth, reference, ref type, %dead, fuzz count, and notes. %dead and fuzz counts are for the trunk section between the current diameter wrap and the one above it and entered on the lower or the two rows.  
 
-For leaning trunks, data for distances and azimuths from a reference need not all be filled in. _SITCHENSIS_ will interpolate distances and azimuths of rows missing these data. The top and bottom rows **_MUST_** have a distance and azimuth, if they don't the "Process_Log" file with record an error and the tree calculations will not complete.
+For leaning trunks, data for distances and azimuths from a reference need not all be filled in. _SITCHENSIS_ will interpolate distances and azimuths of rows missing these data. The top and bottom rows **_MUST_** have a distance and azimuth, if they don't the "Process_Log.txt" file with record an error and the tree calculations will not complete.
 
-Lastly, in the trunk data you may reference one portion of a trunk to another at a different height. To do this use "@" notation, which is: trunk_name@height with no spaces. For example, if referencing a trunk distance and azimuth at 70 m to trunk "M" at 65 m, enter "M@65" with no spaces in the reference column for that row. 
+Lastly, in the trunk data you may reference one portion of a trunk to another at a different height. To do this use "@" notation, which is: "trunk_name@height" with no spaces. For example, if referencing a trunk distance and azimuth at 70 m to trunk "M" at 65 m, enter "M@65" in the reference column for that row. 
 
 ## ["segments" tab](#table-of-contents)
-Segments are essentially defined the same way as trunks, except that they include location data (height, distance, azimuth, reference, and ref type) for the proximal (**base**) and distal (**top**) portion of the segment. Segments are named by hyphenating their origin name and top node name (see table and linked manuscript above). 
+Segments are essentially defined the same way as trunks, except that they include location data (height, distance, azimuth, reference, and ref type) for the proximal (**base**) and distal (**top**) portion of the segment. Segments are named by hyphenating their origin name and top node name (Table 2 and linked manuscript above). 
 
 Another difference between trunks and segments is related to supplemental measurements and buttresses, which are addressed below the following table. Pay special attention to the 'name' and 'position' columns when dealing with these. 
 

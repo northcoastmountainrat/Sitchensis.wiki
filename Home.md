@@ -107,7 +107,7 @@ Segment nodes are designed to represent changes in direction or diameter resulti
 2. Splitting segment at location of supplemental and adding buttress based on note. Note the "position" and "name" change for the buttress.  
 [[https://github.com/northcoastmountainrat/Sitchensis/blob/master/images/split_row.png|alt=Original Data]]
 
-3. Adding info to necessary locations. Note the position info for the supplemental rows, the segment names stays the same. 
+3. Adding info to necessary locations. Note the "position" changes to "mid" for supplemental rows while the segment name stays the same. 
 [[https://github.com/northcoastmountainrat/Sitchensis/blob/master/images/Fill_in.png|alt=Original Data]]
 
 ## ["branches" tab](#table-of-contents)

@@ -41,6 +41,8 @@ The Sitchensis workflow is iterative based on errors it catches, correction of e
 # [TreeTemplate file](#table-of-contents)
 All measurements are made with precision of 0.1 in the units specified. 
 
+Table 1: Definitions of columns common to all tabs in the Excel data entry template
+
 |Column|Units|Description|
 |:---:|:---:|:---|
 |name|-|Name of tree component. Capital letter for trunks (e.g. M), unique hyphenated name for segments <br>(e.g. M-10, 10-11), unique numeric name for branches.|
@@ -54,18 +56,18 @@ All measurements are made with precision of 0.1 in the units specified.
 |fuzz|(count)|Number of branchlets on trunk sections or segments. Branchelets are branches smaller in diameter than a predetermined cutoff for a given species, usually categorized in small (s_fuzz) and large (l_fuzz) classes.|
 
 ## ["main trunk et al." tab](#table-of-contents)
-Main trunks are mapped using diameter wraps at different heights along the trunk. Each diameter wrap is associated with a height, diameter, distance, azimuth, reference, ref type, %dead, fuzz count, and notes. %dead and fuzz counts for the trunk section between the current diameter wrap and the one above it and entered on the current diameter-wrap row.  
+Main trunks are mapped using diameter wraps at different heights along the trunk. Each diameter wrap is associated with a height, diameter, distance, azimuth, reference, ref type, %dead, fuzz count, and notes. %dead and fuzz counts are for the trunk section between the current diameter wrap and the one above it and entered on the current diameter-wrap row.  
 
-For leaning trunks, data for distances and azimuths from a reference can be sparse, meaning that they need not all be filled in. _SITCHENSIS_ will interpolate distances and azimuths of rows missing these data. The top and bottom rows **MUST** have a distance and azimuth, if the don't the Process_Log file with record an error and the tree calculations will not complete.
+For leaning trunks, data for distances and azimuths from a reference need not all be filled in. _SITCHENSIS_ will interpolate distances and azimuths of rows missing these data. The top and bottom rows **_MUST_** have a distance and azimuth, if they don't the "Process_Log" file with record an error and the tree calculations will not complete.
 
-Lastly, in the trunk data you may reference one portion of a trunk to another at a different height. To do this use "@" notation. For example, if I measure a trunk diameter at 70 m and want to reference its distance and azimuth relative to the trunk at 65 m I will enter "M@65" in the reference column for that row. 
+Lastly, in the trunk data you may reference one portion of a trunk to another at a different height. To do this use "@" notation, which is: trunk_name@height with no spaces. For example, if referencing a trunk distance and azimuth at 70 m to trunk "M" at 65 m, enter "M@65" with no spaces in the reference column for that row. 
 
 ## ["segments" tab](#table-of-contents)
-Segments are essentially defined the same way as trunks, except that the data they include location data (height, distance, azimuth, reference, and ref type) for the base (proximal) and top (distal) portion of the segment. Segments are named by hyphenating there origin name and top node name (see table and manuscript). 
+Segments are essentially defined the same way as trunks, except that they include location data (height, distance, azimuth, reference, and ref type) for the proximal (**base**) and distal (**top**) portion of the segment. Segments are named by hyphenating their origin name and top node name (see table and linked manuscript above). 
 
-Another difference between trunks and segments is related to supplemental measurements and buttresses, which will be addressed below the table. Pay special attention to the 'name' and 'position' columns when dealing with these. 
+Another difference between trunks and segments is related to supplemental measurements and buttresses, which are addressed below the following table. Pay special attention to the 'name' and 'position' columns when dealing with these. 
 
-The table below addresses some of the unique features of segment data:  
+Table 2: Some of the unique features of segment data  
 
 |Column|Units|Description|
 |:---:|:---:|:---| 
@@ -81,7 +83,7 @@ The table below addresses some of the unique features of segment data:
 ### Segment references
 Segment bases and tops are typically referenced to the main trunk ("M") and _SITCHENSIS_ calculates the position and radius of the main trunk at the height of the base or top. Segments can also be referenced to node names, custom reference names, or to particular heights along the main trunk.  
 
-Table demonstrating options for referencing bases or tops of segments:  
+Table 3: Options for referencing bases or tops of segments  
 
 |reference|example|notes|
 |:---:|:---:|:---|
@@ -94,7 +96,7 @@ Table demonstrating options for referencing bases or tops of segments:
 |custom|"tape"|exact name of custom reference from cust ref tab|
 
 **_Important note about mid-segment segments:_**  
-* For mid-segment segments from trunks (main of type "T" segments): record the height of the base and use correct naming
+* For mid-segment segments from trunks (main trunk or type "T" segments): record the height of the base and use correct naming (Table 2)
 * For mid-segment segments from type "B" or "L": record the midsegment dist and ref, record base height as 'calc' and leave azi blank
 
 ### Supplemental measurements and buttressing

@@ -136,5 +136,20 @@ Branch bases are located by specifying their origin on the tree. The origin in s
 |midsegment ref|-|For branches from a Type "L" or "B" segment, this is the **distance** to one of the segment ends. For a mid-segment branch from segment "1-2" this can either be "1" or "2", for a mid-segment branch from mid-segment segment "1-2-3" this can either be "1-2" or "3".|  
 
 ## ["custom refs" tab](#table-of-contents)
+Custom references allow you to more easily map trunk lean or refer to a more convenient alternate location. In spreading trees it is sometimes useful to use a prism set in the tree as a reference and measuring distances and azimuths relative to it instead of other segment nodes. _SITCHENSIS_ will use the information on this tab to compute the x,y coordinates of the custom reference so it can be used for calculating trunk and segment locations. 
+
+This tab is potentially confusing because the reference also needs a reference. Pay close attention to the column definitions below.  
+
+|name|-|name of reference can be any character string but must be spelled and capitalized exactly as entered on this tab when referencing it on the main trunk or branch tabs. e.g. "Prism1", "vertTape"|
+|:---:|:---:|:---|
+|diam|(cm)|diameter of the _ custom reference_, usually zero because the reference is a point (prism) or line (vertical tape measure).|
+|dist|(m)|distance of the custom reference to its reference|
+|azi|(&deg;)|azimuth from the custom reference's reference to the custom reference (target)|
+|ref|-|name of reference for custom reference, this is usually the trunk center at average ground level with coordinates (0,0)|
+|ref diam|(cm)|diameter of reference for custom reference, added to distance measurement if distance was to the face of the reference rather than the center, as in the case of a reference to the main trunk at ground level.|
+|ref type|-|Specifies how distance was measured from reference to custom reference. Options are "f2p","p2p","p2f",or "f2f". Use "f" if measured from or to the face of the trunk or custom reference, and use "p" if measured from or to pith (center) of tree component or reference|
+|ref x|(m)|The x-coordinate of the reference for the custom reference, if referencing to the tree center at ground level this is 0|
+|ref y|(m)|The y-coordinate of the reference for the custom reference, if referencing to the tree center at ground level this is 0|
+
 ## ["declination" tab](#table-of-contents)
 ## ["footprint" tab](#table-of-contents)

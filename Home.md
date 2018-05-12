@@ -33,9 +33,9 @@ On Mac or Linux:
   * [Correcting declination](#declination-tab)
 
 ## [Recommended workflow](#table-of-contents)
-The Sitchensis workflow is iterative based on errors it catches, correction of errors by the user, and rerunning of the program. 
+The _SITCHENSIS_ workflow is iterative based on errors it catches, correction of errors by the user, and rerunning of the program. 
 1. Enter data into a standardized Excel template for each tree then feed to the program.  
-2. If errors in the data file do not allow Sitchensis to complete, consult the log files and fix corresponding errors in the Excel file. Once major organizational data errors are rectified, Sitchensis outputs a 3D tree rendering in a browser window. 
+2. If errors in the data file do not allow _SITCHENSIS_ to complete, consult the log files and fix corresponding errors in the Excel file. Once major organizational data errors are rectified, _SITCHENSIS_ outputs a 3D tree rendering in a browser window. 
 3. When the 3D tree renders, pan, zoom, and rotate in any direction as well as turn on or off the display of segments, branches, and their names to look for errors such as floating or inflated appendages. Correct corresponding errors in the Excel file.
 4. Once all errors are corrected _SITCHENSIS_ outputs another Excel file with the final Cartesian coordinates along with all other columns necessary to calculate the final numbers for trunks, segments, and branches into the output folder. This file has the same name as the input file but with the current date appended. As an additional final step, _SITCHENSIS_ offers a function to consolidate all output tree files into a single file for calculating whole-tree numbers.
 5. Enter the consolidated file into the calculation template located in the "Templates" folder of this repository and calculate whole-tree numbers. 
@@ -101,6 +101,9 @@ Table 3: Options for referencing bases or tops of segments
 * For mid-segment segments from trunks (main trunk or type "T" segments): record the height of the base and use correct naming (Table 2)
 * For mid-segment segments from type "B" or "L" segments: record the mid-segment dist and ref, record base height as 'calc' and leave azi blank
 
+**_Pro-tip!_**
+* Enter "from top" or "from bottom" in the notes if a segment is attached to the upper or lower surface of a segment or node, and _SITCHENSIS_ will calculate the vertical offset for you. 
+
 ### Supplemental measurements and buttressing
 Segment nodes are designed to represent changes in direction or diameter resulting from a event in the tree's life such as a broken and healed appendage. Sometimes segment ends are far apart and there is a lot of curve or taper between ends. To accurately capture the segment structure we take supplemental measurements along it. Like segments, these receive height, diameter, dist, azimuth, ref, and ref type. Buttresses are sometimes present below large appendages and are modeled as an inverted cone from the segment base down to a specified height on the trunk it arises from. Both are entered as an additional row as demonstrated below: 
 
@@ -136,6 +139,9 @@ Branch bases are located by specifying their origin on the tree. The origin in s
 |top diam|(cm)|broken and dead branches have a top diameter|
 |midsegment dist|(m)|For branches from a Type "L" or "B" segment, this is the **distance** to one of the segment ends.|
 |midsegment ref|-|For branches from a Type "L" or "B" segment, this is the **distance** to one of the segment ends. For a mid-segment branch from segment "1-2" this can either be "1" or "2", for a mid-segment branch from mid-segment segment "1-2-3" this can either be "1-2" or "3".|  
+
+**_Pro-tip!_**
+* Enter "from top" or "from bottom" in the notes if a branch is attached to the upper or lower surface of a segment or node, and _SITCHENSIS_ will calculate the vertical offset for you. 
 
 ## ["custom refs" tab](#table-of-contents)
 Custom references allow you to more easily map trunk lean or refer to a more convenient alternate location. In spreading trees it is sometimes useful to use a prism set in the tree as a reference and measuring distances and azimuths relative to it instead of other segment nodes. _SITCHENSIS_ will use the information on this tab to compute the x,y coordinates of the custom reference so it can be used for calculating trunk and segment locations. 

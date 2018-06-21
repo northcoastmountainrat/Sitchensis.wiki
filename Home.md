@@ -8,7 +8,9 @@ The instructions begin with a table of definitions for column headings common to
 It may help to consult the included tree file called "MothershipClean.xlsx" in the SitchensisTest folder on this GitHub repository while reading these instructions. 
 
 # Overview
-Begin by entering field data into the template and save it as : "tree_name.xlsx". _SITCHENSIS_ can then read this file directly and calculate Cartesian coordinates for all locations in the tree. _SITCHENSIS_ creates a sub-directory within the source folder of the input tree file called "sitchensis_outputs" where it outputs error-screening and process-log text files, as well as the final calculated coordinates. 
+Begin by entering field data into the template and save it as : "tree_name.xlsx". _SITCHENSIS_ can then read this file directly and calculate Cartesian coordinates for all locations in the tree. _SITCHENSIS_ creates a sub-directory within the source folder of the input tree file called "sitchensis_outputs" where it outputs error-screening and process-log text files, as well as the final calculated coordinates. Lastly, it outputs a 3D rendering of the tree in a browser window for visual error checking.  
+
+[[https://github.com/northcoastmountainrat/Sitchensis/blob/master/images/ProcessFlow.png|alt=ProcessFlow]]
 
 # How to run _SITCHENSIS_  
 1. Follow the installation instructions in the README file in the Sitchensis repository
